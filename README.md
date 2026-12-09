@@ -55,11 +55,11 @@ These are results reported by the research paper; they should not be interpreted
 
 ## Repository status
 
-This repository currently contains the research paper and project documentation. Reproducible source code, tests, configuration, and evaluation artefacts will be added separately as they are implemented and validated.
+This repository currently contains the project overview and a detailed methodology/results summary derived from the research paper. The original manuscript PDF has not yet been uploaded here. Reproducible source code, tests, configuration, and evaluation artefacts will be added separately as they are implemented and validated.
 
 ## Research paper
 
-See [paper/Arun_Constraint_Learning_CAN_Signals.pdf](paper/Arun_Constraint_Learning_CAN_Signals.pdf).
+See [docs/research-methodology.md](docs/research-methodology.md) for a detailed summary of the paper's dataset, methods, rule families, evaluation and limitations.
 
 ## Tools and methods referenced
 
